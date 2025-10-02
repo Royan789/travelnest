@@ -1,0 +1,53 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  color: #333;
+}
+
+/* Hero Titles */
+h2 {
+  font-weight: bold;
+  color: #222;
+}
+
+/* Cards */
+.package-card {
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s;
+}
+
+.package-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+/* Padding for container */
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 767px) {
+  .container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+
+/* কার্ড ডিজাইন */
+.package-card {
+  transition: transform 0.3s ease-in-out;
+}
+
+.package-card:hover {
+  transform: scale(1.05);
+}
